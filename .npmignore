@@ -1,0 +1,18 @@
+# Source files
+src/
+tsconfig.json
+
+# Development files
+.github/
+*.log
+.DS_Store
+.env*
+
+# Test files
+test/
+tests/
+*.test.*
+*.spec.*
+
+# Documentation for development
+README.md
