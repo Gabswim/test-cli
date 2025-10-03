@@ -1,5 +1,5 @@
 {
-  "name": "test-cli",
+  "name": "@gabswim/test-cli",
   "version": "1.0.2",
   "description": "A test CLI application",
   "type": "module",
