@@ -1,12 +1,27 @@
 {
   "name": "test-cli",
-  "version": "1.0.1",
-  "description": "",
+  "version": "1.0.2",
+  "description": "A test CLI application",
   "type": "module",
-  "bin": "src/index.ts",
+  "bin": {
+    "test-cli": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"No tests specified\" && exit 0",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "npm run build && changeset publish"
+  },
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "@changesets/cli": "^2.29.7",
     "@tsconfig/node-lts": "20.1.1",
     "@types/yargs": "17.0.32",
     "typescript": "5.3.3"
